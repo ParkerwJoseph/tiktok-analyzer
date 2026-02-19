@@ -1,4 +1,4 @@
-# TikTok Viral Score Studio
+# tiktok-analyzer
 
 A modern Next.js web app that lets creators:
 
