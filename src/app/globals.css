@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f4f7ff;
+  --canvas-strong: #ffffff;
+  --ink: #111827;
+  --ink-muted: #4b5563;
+  --line: rgba(17, 24, 39, 0.12);
+  --brand: #0f766e;
+  --brand-soft: #ccfbf1;
+  --signal-1: #ffedd5;
+  --signal-2: #dbeafe;
+  --signal-3: #ecfccb;
+}
+
+@theme inline {
+  --color-background: var(--canvas);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-body), sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, var(--signal-1), transparent 35%),
+    radial-gradient(circle at 90% 0%, var(--signal-2), transparent 40%),
+    radial-gradient(circle at 80% 85%, var(--signal-3), transparent 30%),
+    linear-gradient(180deg, #eef2ff 0%, #f8fafc 30%, #ffffff 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), sans-serif;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: #99f6e4;
+  color: #042f2e;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid var(--line);
+  box-shadow:
+    0 20px 55px -30px rgba(15, 23, 42, 0.4),
+    0 8px 24px -20px rgba(2, 6, 23, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.7s ease-out both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
